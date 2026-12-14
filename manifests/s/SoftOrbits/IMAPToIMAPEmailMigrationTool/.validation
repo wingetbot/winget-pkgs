@@ -1,0 +1,1 @@
+{"ValidationVersion":"1.0.0","Waivers":[{"WaiverId":"b6525939-a132-479f-b24d-4be7ea0e32be","TestPlan":"Policy-Test-1.2","PackagePath":"manifests/s/SoftOrbits/IMAPToIMAPEmailMigrationTool/3.6","CommitId":"36670241456ce0e0cbca8751236b3c5a13ad86e8"}],"InstallationVerification":{"Executables":[],"TimeoutInMinutes":0}}
