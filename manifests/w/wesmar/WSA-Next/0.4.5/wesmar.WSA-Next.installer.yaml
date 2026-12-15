@@ -1,8 +1,8 @@
-# Created with YamlCreate.ps1 Dumplings Mod
+# Automatically updated by the winget bot at 2026/Dec/15
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: wesmar.WSA-Next
-PackageVersion: 0.3.4
+PackageVersion: 0.4.5
 MinimumOSVersion: 10.0.22000.0
 InstallerType: msi
 Scope: machine
@@ -16,6 +16,6 @@ ElevationRequirement: elevatesSelf
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/wesmar/wsa-next/releases/download/latest/WSA-Next.msi
-  InstallerSha256: E4A5147EA41DAF1AEC36256FB4FD5A10AF7F76D36A68A2B6F60B6A8A93A4A5CA
+  InstallerSha256: 35587C1E2CFB81B490939A0220A0FE68A81B94FF50F33EF8F07B877DF698254B
 ManifestType: installer
 ManifestVersion: 1.28.0
