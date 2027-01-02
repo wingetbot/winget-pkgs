@@ -1,0 +1,1 @@
+{"ValidationVersion":"1.0.0","Waivers":[{"WaiverId":"793c02cf-aef6-4eae-abaf-f2c48edff99b","TestPlan":"Policy-Test-1.2","PackagePath":"manifests/a/alexazhou/Togobot/0.8.1","CommitId":"cfc9fa9e45515a23d33bae3a9925b44e6e27e947"}],"InstallationVerification":{"Executables":[],"TimeoutInMinutes":0}}
